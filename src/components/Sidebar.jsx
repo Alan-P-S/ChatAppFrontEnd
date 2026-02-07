@@ -1,7 +1,7 @@
 import React from "react";
 import { useEffect } from "react";
 import { useChatStore } from "../store/useChatStore";
-import SidebarSkeleton from "./skeleton/SIdebarSkeleton";
+import SidebarSkeleton from "./skeleton/SidebarSkeleton";
 import { User } from "lucide-react";
 import { useAuthStore } from "../store/useAuthStore";
 
