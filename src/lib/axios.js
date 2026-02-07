@@ -2,6 +2,6 @@ import axios from 'axios';
 
 
 export const axiosInstance = axios.create({
-    baseURL:"http://localhost:3000/api",
+    baseURL:"https://chatappbackend-1-1sbe.onrender.com/api",
     withCredentials:true
 }) 
